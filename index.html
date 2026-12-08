@@ -2,515 +2,599 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Amrutha Ravikumar. AI/ML Engineer, Data Scientist, Applied Researcher. First-author ML research, data systems at scale, and deployed AI tools.">
-<meta name="og:title" content="Amrutha Ravikumar">
-<meta name="og:description" content="AI/ML Engineer, Data Scientist, Applied Researcher. First-author ML research, deployed AI tools, and data systems at scale.">
-<title>Amrutha Ravikumar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amrutha Ravikumar — Data Scientist &amp; ML Researcher</title>
+<meta name="description" content="Amrutha Ravikumar. First-author ML researcher and data scientist who builds the dataset, the model, and the thing the person on the other end actually uses.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --bg:#FAF9F6;
-  --surface:#FFFFFF;
-  --surface-alt:#F5F3EF;
-  --border:rgba(0,0,0,0.08);
-  --border-strong:rgba(0,0,0,0.12);
-  --text:#1E293B;
-  --text-secondary:#64748B;
-  --accent:#B45309;
-  --accent-bg:rgba(180,83,9,0.07);
-  --emerald:#047857;
-  --emerald-bg:rgba(4,120,87,0.07);
-  --serif:'Instrument Serif',Georgia,serif;
-  --sans:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
-  --mono:'JetBrains Mono','Courier New',monospace;
-  --shadow-sm:0 1px 3px rgba(0,0,0,0.04),0 1px 2px rgba(0,0,0,0.06);
-  --shadow-md:0 4px 12px rgba(0,0,0,0.06),0 2px 4px rgba(0,0,0,0.04);
-  --shadow-lg:0 10px 30px rgba(0,0,0,0.08);
-}
-html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#D4D0C8 transparent}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.7;overflow-x:hidden}
-::selection{background:var(--accent);color:#fff}
-a{color:var(--accent);text-decoration:none;transition:opacity 0.2s}
-a:hover{opacity:0.75}
-
-.container{max-width:860px;margin:0 auto;padding:0 28px;position:relative}
-section{padding:90px 0 40px}
-@media(max-width:600px){section{padding:60px 0 24px}.container{padding:0 18px}}
-
-/* ---- Scroll reveal ---- */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.65s cubic-bezier(0.16,1,0.3,1),transform 0.65s cubic-bezier(0.16,1,0.3,1)}
-.reveal.visible{opacity:1;transform:translateY(0)}
-.reveal-d1{transition-delay:0.08s}.reveal-d2{transition-delay:0.16s}.reveal-d3{transition-delay:0.24s}
-
-.eyebrow{display:none}
-.section-title{
-  font-family:var(--serif);font-size:34px;font-weight:400;
-  letter-spacing:-0.01em;line-height:1.2;margin-bottom:36px;color:var(--text);
-  padding-bottom:12px;
-  border-bottom:2px solid var(--accent);
-  display:inline-block;
-  position:relative;
-  padding-left:20px;
-}
-.section-title::before{
-  content:'';position:absolute;left:0;top:14px;
-  width:8px;height:8px;border-radius:50%;
-  background:var(--accent);
-}
-@media(max-width:600px){.section-title{font-size:27px}}
-
-/* ---- Subtle graph-paper grid (the personality layer) ---- */
-body::before{
-  content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
-  background-image:
-    linear-gradient(rgba(0,0,0,0.018) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,0,0,0.018) 1px, transparent 1px);
-  background-size:40px 40px;
-}
-body>*{position:relative;z-index:1}
-
-/* ---- Section divider ---- */
-section+section{border-top:1px solid var(--border)}
-
-/* ================================================================
-   NAV
-================================================================ */
-nav{
-  position:fixed;top:0;left:0;right:0;z-index:100;
-  padding:14px 0;
-  background:rgba(250,249,246,0.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--border);
-  transition:box-shadow 0.3s;
-}
-nav.scrolled{box-shadow:var(--shadow-sm)}
-.nav-inner{max-width:860px;margin:0 auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between}
-.nav-logo{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--text);letter-spacing:0.04em}
-.nav-logo span{color:var(--accent)}
-.nav-links{display:flex;gap:22px;list-style:none}
-.nav-links a{font-size:13px;font-weight:500;color:var(--text-secondary);transition:color 0.2s;text-decoration:none}
-.nav-links a:hover{color:var(--accent);opacity:1}
-@media(max-width:640px){.nav-links{gap:12px}.nav-links a{font-size:12px}}
-
-/* ================================================================
-   HERO
-================================================================ */
-.hero{min-height:100vh;display:flex;align-items:center;padding-top:70px}
-.hero-layout{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;width:100%}
-@media(max-width:700px){.hero-layout{grid-template-columns:1fr;text-align:center}.hero-photo-wrap{justify-self:center;order:-1}}
-
-.hero-photo-wrap{position:relative}
-.hero-photo{
-  width:220px;height:220px;border-radius:50%;object-fit:cover;
-  border:4px solid var(--surface);
-  box-shadow:var(--shadow-lg),0 0 0 1px var(--border);
-  transition:transform 0.4s cubic-bezier(0.16,1,0.3,1);
-}
-.hero-photo:hover{transform:scale(1.03)}
-.hero-photo-ring{
-  position:absolute;inset:-10px;border-radius:50%;
-  border:1.5px dashed var(--accent);opacity:0.3;
-  animation:spin 30s linear infinite;
-}
-@keyframes spin{to{transform:rotate(360deg)}}
-
-.hero-roles{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-@media(max-width:700px){.hero-roles{justify-content:center}}
-.hero-role{
-  font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:0.06em;
-  text-transform:uppercase;color:var(--accent);
-  border:1px solid rgba(180,83,9,0.25);border-radius:999px;padding:5px 13px;
-  background:var(--accent-bg);
-}
-.hero-name{font-family:var(--serif);font-size:clamp(40px,6.5vw,64px);font-weight:400;line-height:1.1;letter-spacing:-0.02em;margin-bottom:10px}
-.hero-tagline{
-  font-family:var(--serif);font-size:clamp(20px,3vw,28px);font-style:italic;
-  color:var(--text-secondary);line-height:1.35;margin-bottom:30px;
-}
-.hero-tagline .cursor{display:inline-block;width:2px;height:0.8em;background:var(--accent);margin-left:3px;vertical-align:text-bottom;animation:blink 1s step-end infinite}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
-
-.hero-links{display:flex;gap:12px;flex-wrap:wrap}
-@media(max-width:700px){.hero-links{justify-content:center}}
-.hero-link{
-  display:inline-flex;align-items:center;gap:6px;
-  font-family:var(--mono);font-size:12px;font-weight:500;
-  color:var(--text-secondary);padding:9px 16px;
-  border:1px solid var(--border);border-radius:6px;
-  background:var(--surface);box-shadow:var(--shadow-sm);
-  transition:all 0.2s;text-decoration:none;
-}
-.hero-link:hover{border-color:var(--accent);color:var(--accent);opacity:1;box-shadow:var(--shadow-md)}
-.hero-link svg{width:15px;height:15px;fill:currentColor}
-
-/* ================================================================
-   ABOUT
-================================================================ */
-.about-text{font-size:15.5px;color:var(--text-secondary);max-width:660px;line-height:1.8}
-.about-text p+p{margin-top:16px}
-
-.stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin-top:36px}
-.stat{
-  background:var(--surface);border:1px solid var(--border);border-radius:8px;
-  padding:20px 18px;text-align:center;box-shadow:var(--shadow-sm);
-  transition:box-shadow 0.3s,border-color 0.3s;
-}
-.stat:hover{box-shadow:var(--shadow-md);border-color:rgba(180,83,9,0.2)}
-.stat-value{font-family:var(--mono);font-size:26px;font-weight:600;color:var(--accent);display:block;margin-bottom:3px}
-.stat-label{font-size:12px;color:var(--text-secondary);line-height:1.4}
-
-/* ================================================================
-   EXPERIENCE
-================================================================ */
-.exp-card{
-  background:var(--surface);border:1px solid var(--border);border-radius:8px;
-  padding:28px;margin-bottom:16px;box-shadow:var(--shadow-sm);
-  transition:box-shadow 0.3s;
-}
-.exp-card:hover{box-shadow:var(--shadow-md)}
-.exp-header{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:10px}
-.exp-title{font-family:var(--serif);font-size:21px;font-weight:400}
-.exp-meta{font-family:var(--mono);font-size:12px;color:var(--text-secondary);text-align:right}
-.exp-org{font-size:14px;color:var(--accent);margin-bottom:12px;display:block}
-.exp-bullets{list-style:none;padding:0}
-.exp-bullets li{position:relative;padding-left:16px;margin-bottom:7px;font-size:14px;color:var(--text-secondary);line-height:1.65}
-.exp-bullets li::before{content:'';position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:0.5}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.tag{font-family:var(--mono);font-size:11px;font-weight:500;color:var(--emerald);background:var(--emerald-bg);border-radius:4px;padding:3px 9px}
-
-/* ================================================================
-   PROJECTS
-================================================================ */
-.projects-grid{display:grid;grid-template-columns:1fr;gap:16px}
-.project{
-  background:var(--surface);border:1px solid var(--border);border-radius:8px;
-  padding:28px;box-shadow:var(--shadow-sm);
-  transition:box-shadow 0.3s,transform 0.3s;
-}
-.project:hover{box-shadow:0 8px 24px rgba(180,83,9,0.08),0 2px 6px rgba(0,0,0,0.04);transform:translateY(-3px)}
-.project-header{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:12px}
-.project-name{font-family:var(--serif);font-size:21px;font-weight:400;flex:1}
-.project-links{display:flex;gap:8px;flex-shrink:0}
-.project-link{
-  font-family:var(--mono);font-size:11px;font-weight:500;
-  color:var(--accent);border:1px solid rgba(180,83,9,0.25);
-  border-radius:4px;padding:5px 11px;background:var(--accent-bg);
-  transition:all 0.2s;white-space:nowrap;text-decoration:none;
-}
-.project-link:hover{background:var(--accent);color:#fff;opacity:1}
-.project-desc{font-size:14px;color:var(--text-secondary);line-height:1.7;margin-bottom:12px}
-.project-highlight{font-family:var(--mono);font-size:12px;color:var(--emerald);margin-bottom:12px;display:block}
-.project-note{font-size:12px;color:var(--text-secondary);font-style:italic;margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}
-
-/* ================================================================
-   WRITING
-================================================================ */
-.writing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
-.article-card{
-  background:var(--surface);border:1px solid var(--border);border-radius:8px;
-  overflow:hidden;box-shadow:var(--shadow-sm);
-  transition:box-shadow 0.3s,transform 0.3s;
-  display:flex;flex-direction:column;text-decoration:none;color:inherit;
-}
-.article-card:hover{box-shadow:0 8px 24px rgba(180,83,9,0.08),0 2px 6px rgba(0,0,0,0.04);transform:translateY(-3px);opacity:1}
-.article-cover{width:100%;height:170px;object-fit:cover;border-bottom:1px solid var(--border)}
-.article-body{padding:20px;flex:1;display:flex;flex-direction:column}
-.article-platform{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
-.article-title{font-family:var(--serif);font-size:18px;font-weight:400;line-height:1.35;margin-bottom:8px;color:var(--text)}
-.article-desc{font-size:13px;color:var(--text-secondary);line-height:1.6;flex:1}
-.article-read{display:inline-block;margin-top:12px;font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:500}
-
-/* ================================================================
-   PREPRINT
-================================================================ */
-.preprint-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:28px;box-shadow:var(--shadow-sm)}
-.preprint-badge{display:inline-block;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#fff;background:var(--accent);border-radius:4px;padding:4px 10px;margin-bottom:14px}
-.preprint-title{font-family:var(--serif);font-size:19px;font-weight:400;line-height:1.4;margin-bottom:8px}
-.preprint-authors{font-size:14px;color:var(--text-secondary);margin-bottom:12px}
-.preprint-abstract{font-size:14px;color:var(--text-secondary);line-height:1.7;margin-bottom:14px}
-
-/* ================================================================
-   CERTIFICATIONS
-================================================================ */
-.certs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.cert{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:22px;box-shadow:var(--shadow-sm);transition:box-shadow 0.3s}
-.cert:hover{box-shadow:var(--shadow-md)}
-.cert-issuer{font-family:var(--mono);font-size:11px;font-weight:500;color:var(--accent);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:6px}
-.cert-name{font-family:var(--serif);font-size:17px;font-weight:400;margin-bottom:4px}
-.cert-date{font-size:13px;color:var(--text-secondary)}
-.cert-desc{font-size:13px;color:var(--text-secondary);margin-top:6px;line-height:1.6}
-
-/* ================================================================
-   CONTACT
-================================================================ */
-.contact-section{padding-bottom:50px}
-.contact-text{font-size:15.5px;color:var(--text-secondary);max-width:540px;margin-bottom:24px;line-height:1.7}
-.contact-email{
-  font-family:var(--mono);font-size:15px;font-weight:500;
-  color:var(--accent);display:inline-flex;align-items:center;gap:8px;
-  padding:12px 20px;border:1px solid rgba(180,83,9,0.25);border-radius:6px;
-  background:var(--accent-bg);transition:all 0.2s;text-decoration:none;
-}
-.contact-email:hover{background:var(--accent);color:#fff;opacity:1}
-.contact-socials{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
-.contact-socials a{
-  font-family:var(--mono);font-size:12px;font-weight:500;
-  color:var(--text-secondary);padding:8px 14px;
-  border:1px solid var(--border);border-radius:4px;
-  background:var(--surface);box-shadow:var(--shadow-sm);
-  transition:all 0.2s;text-decoration:none;
-}
-.contact-socials a:hover{border-color:var(--accent);color:var(--accent);opacity:1}
-
-footer{text-align:center;padding:28px 0;border-top:1px solid var(--border);font-size:12px;color:var(--text-secondary)}
-
-/* ---- Accessibility ---- */
-button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero-photo-ring{animation:none}}
+  :root{
+    --paper:#F2EFE7; --surface:#FBF9F3; --ink:#17181B; --ink-2:#4C4F56; --ink-3:#8B8B84;
+    --line:#D9D4C7; --accent:#0E5A4F; --accent-hover:#0A433B; --warm:#B26B20; --wash:rgba(14,90,79,.07);
+    --maxw:1140px; --serif:"Fraunces",Georgia,serif; --sans:"Hanken Grotesk",system-ui,-apple-system,sans-serif;
+    color-scheme:light; box-sizing:border-box;
+    padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+    font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em;margin:0}
+  a{color:inherit}
+  ::selection{background:var(--accent);color:#fff}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+  nav{position:sticky;top:0;z-index:50;background:rgba(242,239,231,.86);backdrop-filter:saturate(1.3) blur(10px);border-bottom:1px solid var(--line)}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:60}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:4.25rem}
+  .mark{font-family:var(--serif);font-size:1.4rem;font-weight:600;letter-spacing:-.02em;text-decoration:none}
+  .mark span{color:var(--accent)}
+  .nav-links{display:flex;gap:2rem;align-items:center}
+  .nav-links a{text-decoration:none;color:var(--ink-2);font-size:.95rem;font-weight:500;transition:color .18s}
+  .nav-links a:hover{color:var(--accent)}
+  .nav-cv{color:var(--accent)!important}
+  .nav-toggle{display:none;background:none;border:0;font-size:1.5rem;color:var(--ink);cursor:pointer;padding:.25rem}
+  @media(max-width:760px){
+    .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--surface);border-bottom:1px solid var(--line);padding:.5rem 0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+    .nav-links.open{max-height:340px}
+    .nav-links a{padding:.85rem clamp(1.25rem,4vw,2.5rem);width:100%;border-top:1px solid var(--line)}
+    .nav-toggle{display:block}
+  }
+  .hero{position:relative;padding:clamp(3rem,8vw,6rem) 0 clamp(2.5rem,6vw,4rem)}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+  .kicker{font-size:.9rem;font-weight:600;color:var(--accent);margin-bottom:1.25rem}
+  .hero h1{font-size:clamp(2.5rem,6.2vw,4.3rem);letter-spacing:-.025em}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .lede{font-size:clamp(1.08rem,2vw,1.26rem);color:var(--ink-2);max-width:40ch;margin:1.5rem 0 0;line-height:1.5}
+  .cred{display:flex;flex-wrap:wrap;gap:.5rem .9rem;margin-top:1.9rem;align-items:center}
+  .pill{font-size:.86rem;font-weight:500;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem}
+  .pill b{color:var(--accent);font-weight:600}
+  .social{display:flex;gap:1.3rem;margin-top:1.8rem}
+  .social a{font-size:.95rem;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line);padding-bottom:2px;transition:border-color .2s,color .2s}
+  .social a:hover{color:var(--accent);border-color:var(--accent)}
+  .name{font-size:clamp(2.8rem,7.5vw,5rem);letter-spacing:-.03em;line-height:.98}
+  .type-line{font-family:var(--serif);font-style:italic;font-size:clamp(1.25rem,2.6vw,1.85rem);color:var(--accent);margin:1.4rem 0 0;min-height:3.4em;line-height:1.3;max-width:24ch}
+  .caret{color:var(--warm);font-style:normal;font-weight:400;animation:blink 1.05s step-end infinite}
+  @keyframes blink{50%{opacity:0}}
+  .hero-photo{position:relative;width:min(380px,78vw);aspect-ratio:1;margin-left:auto}
+  .hero-photo img{position:absolute;inset:16px;width:calc(100% - 32px);height:calc(100% - 32px);border-radius:50%;object-fit:cover}
+  .hero-photo .ring{position:absolute;inset:0;border-radius:50%;border:2px dashed var(--accent);opacity:.45;animation:spin 28s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media(prefers-reduced-motion:reduce){.hero-photo .ring{animation:none}.caret{animation:none}}
+  @media(max-width:860px){.hero-photo{margin:2.5rem auto 0}}
+  .about-two{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,5vw,3.5rem);align-items:start}
+  @media(max-width:760px){.about-two{grid-template-columns:1fr;gap:1.4rem}}
+  .about-h{font-size:clamp(1.9rem,3.6vw,2.6rem);line-height:1.12}
+  .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
+  .stats-in{display:grid;grid-template-columns:repeat(4,1fr)}
+  .stat{padding:1.9rem 1.4rem;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:0}
+  .stat .n{font-family:var(--serif);font-size:clamp(1.9rem,4vw,2.7rem);font-weight:500;color:var(--warm);line-height:1;font-variant-numeric:tabular-nums}
+  .stat .l{font-size:.86rem;color:var(--ink-2);margin-top:.55rem;line-height:1.35}
+  @media(max-width:680px){.stats-in{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}}
+  section.block{padding:clamp(3.5rem,8vw,6rem) 0}
+  .shead{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:2.6rem;flex-wrap:wrap}
+  .shead h2{font-size:clamp(1.8rem,3.6vw,2.5rem)}
+  .shead p{color:var(--ink-2);font-size:1rem;max-width:34ch;margin:0}
+  .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,3.5rem);align-items:start}
+  @media(max-width:760px){.about-grid{grid-template-columns:1fr;gap:1.8rem}}
+  .photo{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:radial-gradient(120% 120% at 30% 20%,#15756690,transparent),linear-gradient(140deg,#0E5A4F,#17181B);border:1px solid var(--line)}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .photo .mono{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:4rem;color:#F2EFE7;font-weight:500}
+  .about-copy p{font-size:1.12rem;color:var(--ink);line-height:1.62;margin:0 0 1.1rem}
+  .about-copy p.muted{color:var(--ink-2);font-size:1.02rem}
+  .about-copy h2{font-size:clamp(1.7rem,3.4vw,2.3rem);margin-bottom:1.3rem}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .25s,transform .25s,box-shadow .25s}
+  .card:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:0 18px 50px -28px rgba(14,90,79,.55)}
+  .cover{height:132px;width:100%;display:block;border-bottom:1px solid var(--line)}
+  .card-body{padding:1.7rem 1.7rem 1.8rem}
+  .card .domain{font-size:.8rem;font-weight:600;color:var(--accent);margin-bottom:.9rem}
+  .card .q{font-family:var(--serif);font-size:1.38rem;line-height:1.22;letter-spacing:-.01em;color:var(--ink)}
+  .card .metric{margin:1.3rem 0 .2rem;display:flex;align-items:baseline;gap:.6rem}
+  .card .metric .big{font-family:var(--serif);font-size:2.2rem;font-weight:500;color:var(--warm);line-height:1}
+  .card .metric .unit{font-size:.9rem;color:var(--ink-2);font-weight:500;max-width:19ch;line-height:1.25}
+  .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.2rem}
+  .tag{font-size:.77rem;color:var(--ink-2);background:var(--wash);border-radius:6px;padding:.25rem .55rem;font-weight:500}
+  .card-foot{margin-top:1.4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  .expand-btn{background:none;border:0;color:var(--accent);font-family:var(--sans);font-size:.92rem;font-weight:600;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:.4rem}
+  .expand-btn .chev{transition:transform .25s}
+  .expand-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+  .links{display:flex;gap:.9rem}
+  .links a{font-size:.87rem;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--line);transition:.2s}
+  .links a:hover{color:var(--accent);border-color:var(--accent)}
+  .detail{max-height:0;overflow:hidden;transition:max-height .4s ease}
+  .detail-in{padding-top:1.4rem;margin-top:1.4rem;border-top:1px solid var(--line)}
+  .detail h4{font-family:var(--sans);font-size:.82rem;font-weight:700;color:var(--accent);margin:1.1rem 0 .35rem}
+  .detail h4:first-child{margin-top:0}
+  .detail p{font-size:.97rem;color:var(--ink-2);margin:0;line-height:1.55}
+  .writing{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+  .writing-3{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:900px){.writing-3{grid-template-columns:1fr 1fr}}
+  @media(max-width:760px){.writing,.writing-3{grid-template-columns:1fr}}
+  .article{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.8rem;transition:border-color .25s,transform .25s}
+  .article:hover{border-color:var(--accent);transform:translateY(-3px)}
+  .article .src{font-size:.82rem;font-weight:600;color:var(--accent);margin-bottom:.9rem}
+  .article h3{font-size:1.3rem;line-height:1.24;color:var(--ink)}
+  .article p{color:var(--ink-2);font-size:.97rem;margin:.9rem 0 0;line-height:1.5}
+  .article .go{margin-top:1.1rem;font-weight:600;font-size:.9rem;color:var(--accent)}
+  .paper-card{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 14px 14px 0;padding:2.1rem 2rem}
+  .paper-card .src{font-size:.85rem;font-weight:600;color:var(--accent);margin-bottom:1rem}
+  .paper-card h3{font-size:clamp(1.3rem,2.6vw,1.75rem);line-height:1.25}
+  .paper-card .authors{font-size:.98rem;color:var(--ink-2);margin:1rem 0}
+  .paper-card .authors b{color:var(--ink)}
+  .paper-card p{color:var(--ink-2);font-size:1rem;margin:1rem 0 1.4rem;line-height:1.55;max-width:70ch}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:.7rem 1.3rem;border-radius:9px;transition:background .2s}
+  .btn:hover{background:var(--accent-hover)}
+  .cv{background:var(--ink);color:#F2EFE7;border-radius:18px;padding:clamp(2rem,5vw,3.2rem);display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  @media(max-width:760px){.cv{grid-template-columns:1fr;gap:2rem}}
+  .cv h2{color:#fff;font-size:clamp(1.8rem,3.6vw,2.4rem)}
+  .cv p{color:#C9C6BD;margin:1rem 0 0;font-size:1.05rem;line-height:1.55;max-width:38ch}
+  .cv-dl{display:flex;flex-direction:column;gap:1rem}
+  .dl{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:1.1rem 1.3rem;text-decoration:none;color:#fff;transition:background .2s,border-color .2s,transform .2s}
+  .dl:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);transform:translateX(4px)}
+  .dl .t{font-weight:600;font-size:1.05rem}
+  .dl .t{display:block}
+  .dl .s{display:block;font-size:.86rem;color:#B9B6AD;margin-top:.4rem}
+  .dl .ic{font-size:1.4rem;flex-shrink:0}
+  .contact{text-align:center;padding:clamp(4rem,9vw,7rem) 0}
+  .contact h2{font-size:clamp(2rem,5vw,3.1rem);max-width:18ch;margin:0 auto}
+  .contact p{color:var(--ink-2);font-size:1.15rem;max-width:46ch;margin:1.5rem auto 0;line-height:1.55}
+  .contact .email{display:inline-block;margin-top:2rem;font-family:var(--serif);font-size:clamp(1.3rem,3vw,1.9rem);color:var(--accent);text-decoration:none;border-bottom:2px solid var(--line);padding-bottom:4px;transition:border-color .2s}
+  .contact .email:hover{border-color:var(--accent)}
+  .contact .social{justify-content:center}
+  footer{border-top:1px solid var(--line);padding:2rem 0;text-align:center;color:var(--ink-3);font-size:.9rem}
 </style>
 </head>
 <body>
 
-<nav id="nav">
-  <div class="nav-inner">
-    <div class="nav-logo"><span>A</span>R</div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#writing">Writing</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="Amrutha_Ravikumar_Resume.pdf" target="_blank">Resume</a></li>
-    </ul>
+<nav>
+  <div class="wrap nav-in">
+    <a href="#top" class="mark">A<span>R</span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <div class="nav-links" id="navlinks">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#writing">Writing</a>
+      <a href="#research">Research</a><a href="#resume" class="nav-cv">Résumé</a><a href="#contact">Contact</a>
+    </div>
   </div>
 </nav>
 
-<section class="hero" id="hero">
-  <div class="container">
-    <div class="hero-layout">
-      <div class="hero-content">
-        <div class="hero-roles reveal">
-          <span class="hero-role">AI/ML Engineer</span>
-          <span class="hero-role">Data Scientist</span>
-          <span class="hero-role">Applied Researcher</span>
-        </div>
-        <h1 class="hero-name reveal reveal-d1">Amrutha Ravikumar</h1>
-        <p class="hero-tagline reveal reveal-d2">I got into data through business, which means I've always had a face in mind for who reads the output.<span class="cursor"></span></p>
-        <div class="hero-links reveal reveal-d3">
-          <a href="https://github.com/Amy-way05" target="_blank" class="hero-link">
-            <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.838 1.237 1.838 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23A11.51 11.51 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .322.218.694.825.576C20.565 21.795 24 17.298 24 12 24 5.37 18.627 0 12 0z"/></svg>
-            GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/amrutha218" target="_blank" class="hero-link">
-            <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            LinkedIn
-          </a>
-          <a href="https://scholar.google.com/citations?user=RIVcDU8AAAAJ" target="_blank" class="hero-link">
-            <svg viewBox="0 0 24 24"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 100 14 7 7 0 000-14z"/></svg>
-            Scholar
-          </a>
-        </div>
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="kicker">AI/ML Engineer · Data Scientist · Applied Researcher</div>
+      <h1 class="name">Amrutha Ravikumar</h1>
+      <p class="type-line"><span id="typed"></span><span class="caret">|</span></p>
+      <div class="cred">
+        <span class="pill">MS Applied Machine Intelligence</span>
       </div>
-      <div class="hero-photo-wrap reveal reveal-d2">
-        <div class="hero-photo-ring"></div>
-        <img src="profile.jpg" alt="Amrutha Ravikumar" class="hero-photo">
+      <div class="social">
+        <a href="https://github.com/Amy-way05" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/amrutha218" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=RIVcDU8AAAAJ" target="_blank" rel="noopener">Google Scholar</a>
       </div>
     </div>
+    <div class="hero-photo">
+      <div class="ring"></div>
+      <img src="profile.jpg" alt="Amrutha Ravikumar">
+    </div>
   </div>
-</section>
+</header>
 
-<section id="about">
-  <div class="container">
-    <h2 class="section-title reveal">About</h2>
-    <div class="about-text reveal">
+<div class="stats">
+  <div class="wrap stats-in" id="statrow">
+    <div class="stat"><div class="n" data-to="82397" data-fmt="int">0</div><div class="l">penalty records scraped and structured from scratch</div></div>
+    <div class="stat"><div class="n" data-to="72531" data-fmt="int">0</div><div class="l">U.S. census tracts integrated across 4 federal datasets</div></div>
+    <div class="stat"><div class="n" data-to="1.47" data-suffix="M" data-fmt="dec">0</div><div class="l">retail transactions behind one causal estimate</div></div>
+    <div class="stat"><div class="n" data-to="1" data-suffix="st" data-fmt="int">0</div><div class="l">author on a peer-reviewed preprint</div></div>
+  </div>
+</div>
+
+<section class="block" id="about">
+  <div class="wrap about-two reveal">
+    <div><h2 class="about-h">I build the data, the model, and the part a person actually uses.</h2></div>
+    <div class="about-copy">
       <p>I came into analytics through business. That background shaped how I work: I start from the problem someone needs to solve, figure out whether the data can actually answer it, and make sure the person on the other end can use what I hand them.</p>
-      <p>MS in Applied Machine Intelligence at Northeastern University (4.0 GPA). Over the past year I've led first-author ML research with a six-person cross-institutional team, built evaluation pipelines for nonprofits across Maine, and designed databases reconciling messy federal data across 72,000+ census tracts.</p>
-      <p>I work across the full arc of a data problem: scoping, cleaning, modeling, validating, and communicating what it means to the people who need to act on it.</p>
-    </div>
-    <div class="stats-row">
-      <div class="stat reveal"><span class="stat-value" data-target="4.0" data-decimals="1">0</span><span class="stat-label">GPA</span></div>
-      <div class="stat reveal reveal-d1"><span class="stat-value" data-target="13777" data-decimals="0">0</span><span class="stat-label">Penalty outcomes analyzed</span></div>
-      <div class="stat reveal reveal-d2"><span class="stat-value" data-target="72531" data-decimals="0">0</span><span class="stat-label">Census tracts integrated</span></div>
-      <div class="stat reveal reveal-d3"><span class="stat-value" data-target="0" data-special="1st">1st</span><span class="stat-label">Author, preprint on SportRxiv</span></div>
+      <p class="muted">Over the past year I've led first-author ML research with a six-person cross-institutional team, built evaluation pipelines for nonprofits across Maine, and designed databases reconciling messy federal data across 72,000+ census tracts.</p>
+      <p class="muted">I work across the full arc of a data problem: scoping, cleaning, modeling, validating, and communicating what it means to the people who need to act on it. Finishing my MS in Applied Machine Intelligence at Northeastern's Roux Institute this December.</p>
     </div>
   </div>
 </section>
 
-<section id="experience">
-  <div class="container">
-    <h2 class="section-title reveal">Experience</h2>
-    <div class="exp-card reveal">
-      <div class="exp-header"><h3 class="exp-title">ML Research Analyst</h3><div class="exp-meta">Jan 2026 &middot; Jun 2026</div></div>
-      <span class="exp-org">Ahmedabad University &middot; NCAA data partnership with Sacred Heart University, CT</span>
-      <ul class="exp-bullets">
-        <li>Integrated 13,777 minor-penalty outcomes across 55 NCAA Division I programs with 5 seasons of play-by-play data into a unified analytic database.</li>
-        <li>Built Q-learning models (8-state reward structure, 10,000 iterations) and Markov Chain transition maps. Validated via leave-one-season-out cross-validation and 500-game bootstrap resampling (Wilcoxon p &lt; 0.0001).</li>
-        <li>Delivered a decision-support framework giving coaching staff actionable personnel deployment recommendations.</li>
-        <li>First-author preprint on SportRxiv with a 6-author cross-institutional research team.</li>
-      </ul>
-      <div class="tags"><span class="tag">Python</span><span class="tag">Q-Learning</span><span class="tag">Markov Chains</span><span class="tag">Scikit-learn</span><span class="tag">BeautifulSoup</span></div>
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="reveal" style="margin-bottom:2.6rem">
+      <h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem)">Questions worth answering</h2>
+      <p style="color:var(--ink-2);margin:.6rem 0 0;font-size:1rem">Every project here started as a real question. Open one to read how the data answered it.</p>
     </div>
-    <div class="exp-card reveal">
-      <div class="exp-header"><h3 class="exp-title">Data Analyst</h3><div class="exp-meta">Feb 2026 &middot; Jun 2026</div></div>
-      <span class="exp-org">Northeastern University Roux Institute &middot; Data for Social Good, LSHE Team</span>
-      <ul class="exp-bullets">
-        <li>Competitively selected for a cohort evaluating AI-assisted program impact for nonprofits and service providers across Maine.</li>
-        <li>Co-designed a dual-phase evaluation framework combining Kirkpatrick Model survey methodology with a CIPP structured analysis pipeline.</li>
-        <li>Engineered a Python pipeline with Likert-scale normalization and NLP text mining (TF-IDF, cosine similarity) to audit qualitative stakeholder responses at scale.</li>
-        <li>Delivered evaluation report accepted by the LSHE team and briefed directly to program stakeholders.</li>
-      </ul>
-      <div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">TF-IDF</span><span class="tag">Pandas</span><span class="tag">Cosine Similarity</span></div>
-    </div>
-  </div>
-</section>
+    <div class="cards">
 
-<section id="projects">
-  <div class="container">
-    <h2 class="section-title reveal">Projects</h2>
-    <div class="projects-grid">
-      <div class="project reveal">
-        <div class="project-header"><h3 class="project-name">Dementia Risk Cohort &middot; NHANES</h3><div class="project-links"><a href="https://github.com/Amy-way05/dementia-risk-cohort" target="_blank" class="project-link">GitHub</a><a href="https://dementia-risk-cohort.streamlit.app" target="_blank" class="project-link">Live App</a></div></div>
-        <span class="project-highlight">3,126 adults aged 60+ · 2 NHANES waves · real CDC data · deployed Streamlit app</span>
-        <p class="project-desc">End-to-end analysis of cognitive impairment risk using real CDC NHANES data. Interactive Streamlit dashboard with four tabs: cohort profile with age-stratified impairment rates and income gradients; multi-wave prevalence analysis with bootstrap 95% CIs showing an 8.8 pp decline from 2012 to 2014; logistic regression with forest plot (AUC=0.716); and an interactive A/B test simulator with live power curves and feasibility checks.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">statsmodels</span><span class="tag">scikit-learn</span><span class="tag">CDC NHANES</span></div>
-      </div>
-      <div class="project reveal">
-        <div class="project-header"><h3 class="project-name">Grocery Loyalty Campaign: Causal Impact Analysis</h3><div class="project-links"><a href="https://github.com/Amy-way05/grocery-loyalty-dbms-sql-design" target="_blank" class="project-link">GitHub</a><a href="https://amy-way05.github.io/grocery-loyalty-dbms-sql-design/" target="_blank" class="project-link">Live</a></div></div>
-        <span class="project-highlight">1,133 households, real Dunnhumby retail data, propensity matching and difference in differences</span>
-        <p class="project-desc">A naive comparison of a real coupon campaign claimed a 78% sales lift. Using propensity score matching and difference in differences on 1.47 million real transactions, I isolated the true causal effect at $140 per household (p less than 0.0001), an estimated 1,094% ROI. Found that the lift was concentrated in lower income, larger households, that only 16% of the effect persisted after the campaign ended, and that redeemers broadened their baskets rather than cherry picking the discounted item. Built and deployed an interactive uplift targeting tool using a two model (T-learner) approach so a marketing team can score any household profile in real time.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Causal Inference</span><span class="tag">Propensity Matching</span><span class="tag">pandas</span><span class="tag">scikit-learn</span><span class="tag">Dunnhumby</span></div>
-      </div>
-      <div class="project reveal">
-        <div class="project-header"><h3 class="project-name">Food Intervention Priority Index (FIPI)</h3><div class="project-links"><a href="https://github.com/Amy-way05/food-intervention-priority-index" target="_blank" class="project-link">GitHub</a><a href="https://amy-way05.github.io/food-intervention-priority-index/" target="_blank" class="project-link">Live</a><a href="https://medium.com/@amrutha.sultan/scoring-72-531-census-tracts-for-food-vulnerability-81dfb5d5dbbd" target="_blank" class="project-link">Writeup</a></div></div>
-        <span class="project-highlight">72,531 census tracts across 51 states</span>
-        <p class="project-desc">Designed a PostgreSQL database integrating four federal datasets (USDA, Census ACS, County Health Rankings, SNAP) across 72,531 U.S. census tracts. Built a composite vulnerability scoring model with statistical validation (p &lt; 0.001). The SNAP gap analysis revealed that 45% of scored counties have safety nets that exist on paper but fail geographically. Interactive Tableau dashboards at state and county granularity.</p>
-        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">SQL</span><span class="tag">Tableau</span><span class="tag">Python</span><span class="tag">Data Engineering</span></div>
-      </div>
-      <div class="project reveal">
-        <div class="project-header"><h3 class="project-name">NCAA Hockey Intelligence System</h3><div class="project-links"><a href="https://github.com/Amy-way05/shu-hockey-intelligence" target="_blank" class="project-link">GitHub</a><a href="https://doi.org/10.51224/SportRxiv.972" target="_blank" class="project-link">Preprint</a><a href="https://amruthar18.hashnode.dev/building-a-decision-support-framework-when-no-dataset-exists" target="_blank" class="project-link">Writeup</a></div></div>
-        <span class="project-highlight">13,777 penalty outcomes, 55 D1 programs, first-author preprint</span>
-        <p class="project-desc">End-to-end research pipeline from web scraping to a preprint on SportRxiv. No public dataset existed for NCAA penalty-kill analysis, so I built one from scratch: scraped 5 seasons of play-by-play data, integrated macro and micro datasets, and ran Q-learning and Markov Chain models to produce personnel deployment recommendations for coaching staff. Validated via LOSO cross-validation and 500-game bootstrap resampling.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">BeautifulSoup</span><span class="tag">Selenium</span><span class="tag">Q-Learning</span><span class="tag">Markov Chains</span></div>
-      </div>
-      <div class="project reveal">
-        <div class="project-header"><h3 class="project-name">AI-Powered Financial Chatbot (10-K Analysis)</h3><div class="project-links"><a href="https://github.com/Amy-way05/gfc-financial-chatbot" target="_blank" class="project-link">GitHub</a><a href="https://finscope-ai-7obv.onrender.com" target="_blank" class="project-link">Live App</a></div></div>
-        <span class="project-highlight">3 companies, 3 fiscal years, 12 financial metrics, deployed web app</span>
-        <p class="project-desc">Built a rule-based financial chatbot that analyzes Apple, Microsoft, and Tesla 10-K filings (FY2023 to FY2025). Extracted data directly from SEC EDGAR, engineered 12 derived metrics (margins, growth rates, cash conversion, leverage), and deployed a Flask web app with per-user session state. Caught and fixed a real normalization bug during testing where hyphenated queries silently returned wrong answers, and designed context-aware ratio explanations so the chatbot explains why a number is high or low, beyond simply stating it.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Pandas</span><span class="tag">SEC EDGAR</span><span class="tag">Financial Analysis</span></div>
-        <p class="project-note">Completed as part of the BCG X GenAI Job Simulation (Forage), Aug 2026</p>
-      </div>
-      <div class="project reveal">
-        <div class="project-header"><h3 class="project-name">Consumer Segmentation and Motivation Analysis</h3></div>
-        <span class="project-highlight">3,000+ survey responses, client-facing deliverable</span>
-        <p class="project-desc">Built segmentation models on 3,000+ survey responses for Wyman and Son (ME). PCA for dimensionality reduction and K-Means clustering with statistical validation (p &lt; 0.001). Identified high-intent teen/tween households as the primary growth segment, directly informing client marketing strategy.</p>
-        <div class="tags"><span class="tag">R</span><span class="tag">Python</span><span class="tag">PCA</span><span class="tag">K-Means</span><span class="tag">Tableau</span></div>
-      </div>
-      <div class="project reveal">
-        <div class="project-header"><h3 class="project-name">AI-Assisted Program Evaluation (Data for Social Good)</h3></div>
-        <span class="project-highlight">Accepted by Northeastern LSHE team</span>
-        <p class="project-desc">Designed and delivered an evaluation framework for healthcare and nonprofit programs across Maine. Combined Kirkpatrick survey methodology with CIPP analysis. Built a Python pipeline with TF-IDF text mining to audit qualitative stakeholder responses at scale. Report accepted by the LSHE team and briefed to program stakeholders.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">TF-IDF</span><span class="tag">Cosine Similarity</span><span class="tag">Program Evaluation</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="writing">
-  <div class="container">
-    <h2 class="section-title reveal">Writing</h2>
-    <div class="writing-grid">
-      <a href="https://medium.com/@amrutha.sultan/scoring-72-531-census-tracts-for-food-vulnerability-81dfb5d5dbbd" target="_blank" class="article-card reveal">
-        <img src="https://miro.medium.com/v2/resize:fill:1200:632/g:fp:0.5:0.68/1*O5MN3ytA6txRJjz4UQjLhw.jpeg" alt="FIPI article cover" class="article-cover" loading="lazy" onerror="this.style.display='none'">
-        <div class="article-body">
-          <span class="article-platform">Medium</span>
-          <h3 class="article-title">Scoring 72,531 Census Tracts for Food Vulnerability</h3>
-          <p class="article-desc">If you could open only 10 new food pantries in America tomorrow, which 10 counties would save the most lives and why? The data to see all of this already exists. What didn't exist was a single reproducible ranking.</p>
-          <span class="article-read">Read on Medium &rarr;</span>
+      <article class="card reveal">
+        <canvas class="cover" data-viz="heat" width="760" height="264"></canvas>
+        <div class="card-body">
+          <div class="domain">Sports analytics · Reinforcement learning</div>
+          <div class="q">When you're killing a penalty, does it actually matter who's on the ice?</div>
+          <div class="metric"><span class="big">83%</span><span class="unit">less goal-against risk with the right personnel</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Q-Learning</span><span class="tag">Markov Chains</span><span class="tag">BeautifulSoup</span></div>
+          <div class="card-foot">
+            <button class="expand-btn" aria-expanded="false">Read the full story <span class="chev">▾</span></button>
+            <div class="links"><a href="https://github.com/Amy-way05/shu-hockey-intelligence" target="_blank" rel="noopener">GitHub</a><a href="https://doi.org/10.51224/SportRxiv.972" target="_blank" rel="noopener">Preprint</a></div>
+          </div>
+          <div class="detail"><div class="detail-in">
+            <h4>The gap</h4><p>No public dataset existed for NCAA penalty-kill analysis. Coaching staff decided personnel on instinct and film review, with nothing to quantify the risk of one lineup over another.</p>
+            <h4>What I built</h4><p>A Python scraping pipeline that pulled 82,397 penalty records from 9,730 box scores across 53 site layouts and 8 seasons, normalized into 67 canonical programmes. Then Q-learning and Markov Chain models, validated with leave-one-season-out cross-validation and 500-game bootstrap resampling (Wilcoxon p &lt; 0.0001).</p>
+            <h4>What I found</h4><p>Personnel choice moves the needle: the right configuration cut offensive-value risk by 83%. Coaching staff confirmed the top recommendation matched their best roster across all 4 test programmes. Now a first-author preprint under review at the Journal of Sports Analytics.</p>
+          </div></div>
         </div>
-      </a>
-      <a href="https://amruthar18.hashnode.dev/building-a-decision-support-framework-when-no-dataset-exists" target="_blank" class="article-card reveal reveal-d1">
-        <img src="https://cdn.hashnode.com/uploads/covers/6a8e03e464e50eb7d2350542/c00ba44a-e55c-4d7a-b720-d38108e945a8.png" alt="Hockey RL article cover" class="article-cover" loading="lazy" onerror="this.style.display='none'">
-        <div class="article-body">
-          <span class="article-platform">Hashnode</span>
-          <h3 class="article-title">Building a Decision-Support Framework When No Dataset Exists</h3>
-          <p class="article-desc">The hardest projects are the ones where there's no prior work to reference. No benchmark, no existing dataset, no paper to cite. Penalty-kill deployment in NCAA ice hockey was exactly that kind of project.</p>
-          <span class="article-read">Read on Hashnode &rarr;</span>
+      </article>
+
+      <article class="card reveal">
+        <canvas class="cover" data-viz="did" width="760" height="264"></canvas>
+        <div class="card-body">
+          <div class="domain">Causal inference · Retail</div>
+          <div class="q">A coupon campaign claimed a 78% sales lift. Was any of it real?</div>
+          <div class="metric"><span class="big">+1,094%</span><span class="unit">true ROI, once the fake lift was stripped out</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Propensity Matching</span><span class="tag">Diff-in-Diff</span><span class="tag">Uplift Modeling</span></div>
+          <div class="card-foot">
+            <button class="expand-btn" aria-expanded="false">Read the full story <span class="chev">▾</span></button>
+            <div class="links"><a href="https://github.com/Amy-way05/grocery-loyalty-dbms-sql-design" target="_blank" rel="noopener">GitHub</a><a href="https://amy-way05.github.io/grocery-loyalty-dbms-sql-design/" target="_blank" rel="noopener">Live</a></div>
+          </div>
+          <div class="detail"><div class="detail-in">
+            <h4>The gap</h4><p>A naive before-and-after comparison credited the campaign with a 78% lift. But the households that redeemed coupons were different to begin with, so most of that number was selection bias, not effect.</p>
+            <h4>What I built</h4><p>Propensity score matching and difference-in-differences across 1.47M real Dunnhumby transactions to isolate the true causal effect, plus a two-model (T-learner) uplift tool that scores any household profile in real time.</p>
+            <h4>What I found</h4><p>The real effect was $140 per household (p &lt; 0.0001), an estimated +1,094% ROI, roughly half the naive estimate. The lift concentrated in lower-income, larger households, only 16% persisted after the campaign, and redeemers broadened their baskets rather than cherry-picking the discount.</p>
+          </div></div>
         </div>
+      </article>
+
+      <article class="card reveal">
+        <canvas class="cover" data-viz="curve" width="760" height="264"></canvas>
+        <div class="card-body">
+          <div class="domain">Healthcare · Deployed app</div>
+          <div class="q">Can a few routine health markers flag who's at risk of cognitive decline?</div>
+          <div class="metric"><span class="big">3,126</span><span class="unit">adults aged 60+ in a deployed cohort study</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">statsmodels</span><span class="tag">scikit-learn</span></div>
+          <div class="card-foot">
+            <button class="expand-btn" aria-expanded="false">Read the full story <span class="chev">▾</span></button>
+            <div class="links"><a href="https://github.com/Amy-way05/dementia-risk-cohort" target="_blank" rel="noopener">GitHub</a><a href="https://dementia-risk-cohort.streamlit.app" target="_blank" rel="noopener">Live App</a></div>
+          </div>
+          <div class="detail"><div class="detail-in">
+            <h4>The gap</h4><p>Cognitive-decline risk factors are well studied in papers but rarely sitting in a tool a non-statistician can actually explore and interrogate.</p>
+            <h4>What I built</h4><p>An end-to-end cohort analysis on real CDC NHANES data across two waves, deployed as a four-tab Streamlit dashboard: cohort profile, multi-wave prevalence with bootstrap 95% CIs, logistic regression with a forest plot, and a live A/B test power simulator.</p>
+            <h4>What I found</h4><p>Age was the strongest predictor (OR = 1.099 per year, p &lt; 0.001) and income-to-poverty ratio was protective. The model reached AUC = 0.716, and prevalence fell 8.8 percentage points across the two waves. Anyone can now run the numbers themselves in the browser.</p>
+          </div></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <canvas class="cover" data-viz="classify" width="760" height="264"></canvas>
+        <div class="card-body">
+          <div class="domain">Machine learning · NLP</div>
+          <div class="q">What separates a restaurant that survives from one that closes?</div>
+          <div class="metric"><span class="big">75.2%</span><span class="unit">classification accuracy, 89.2% specificity</span></div>
+          <div class="tags"><span class="tag">R</span><span class="tag">KNN</span><span class="tag">TF-IDF</span><span class="tag">K-Means</span><span class="tag">VADER</span></div>
+          <div class="card-foot">
+            <button class="expand-btn" aria-expanded="false">Read the full story <span class="chev">▾</span></button>
+            <div class="links"><a href="https://github.com/Amy-way05/yelp-closure-prediction" target="_blank" rel="noopener">GitHub</a></div>
+          </div>
+          <div class="detail"><div class="detail-in">
+            <h4>The gap</h4><p>Structured features (ratings, price, location) predict business closure only so far. The signal in what customers actually write in reviews usually goes unused.</p>
+            <h4>What I built</h4><p>A KNN classifier on 11,266 Yelp businesses, paired with TF-IDF text mining, VADER sentiment, and K-means clustering (k = 7) across 10,000 reviews to surface qualitative failure patterns the structured model missed.</p>
+            <h4>What I found</h4><p>The model reached 75.2% accuracy and 89.2% specificity, and the text clusters exposed recurring themes in struggling businesses that the numeric features alone never captured. A group capstone project.</p>
+          </div></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <canvas class="cover" data-viz="grid" width="760" height="264"></canvas>
+        <div class="card-body">
+          <div class="domain">Public health · Data engineering</div>
+          <div class="q">If you could open only 10 food pantries tomorrow, where would they save the most lives?</div>
+          <div class="metric"><span class="big">45%</span><span class="unit">of counties have safety nets that fail geographically</span></div>
+          <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">SQL</span><span class="tag">Tableau</span><span class="tag">Python</span></div>
+          <div class="card-foot">
+            <button class="expand-btn" aria-expanded="false">Read the full story <span class="chev">▾</span></button>
+            <div class="links"><a href="https://github.com/Amy-way05/food-intervention-priority-index" target="_blank" rel="noopener">GitHub</a><a href="https://amy-way05.github.io/food-intervention-priority-index/" target="_blank" rel="noopener">Live</a></div>
+          </div>
+          <div class="detail"><div class="detail-in">
+            <h4>The gap</h4><p>The data to rank America's most food-vulnerable places already exists, scattered across four federal sources. What didn't exist was a single reproducible ranking anyone could act on.</p>
+            <h4>What I built</h4><p>A 12-file PostgreSQL pipeline integrating USDA, Census ACS, County Health Rankings and SNAP data across 72,531 census tracts, a composite vulnerability score with statistical validation (p &lt; 0.001), and interactive Tableau dashboards at state and county granularity.</p>
+            <h4>What I found</h4><p>The SNAP gap analysis showed 45% of scored counties have safety nets that exist on paper but fail geographically, the places where a new intervention would do the most good.</p>
+          </div></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <canvas class="cover" data-viz="bars" width="760" height="264"></canvas>
+        <div class="card-body">
+          <div class="domain">Applied AI · Finance</div>
+          <div class="q">Can a chatbot explain why a company's numbers look the way they do, not just repeat them?</div>
+          <div class="metric"><span class="big">12</span><span class="unit">derived financial metrics across 3 firms, 3 fiscal years</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SEC EDGAR</span><span class="tag">pandas</span></div>
+          <div class="card-foot">
+            <button class="expand-btn" aria-expanded="false">Read the full story <span class="chev">▾</span></button>
+            <div class="links"><a href="https://github.com/Amy-way05/gfc-financial-chatbot" target="_blank" rel="noopener">GitHub</a><a href="https://finscope-ai-7obv.onrender.com" target="_blank" rel="noopener">Live App</a></div>
+          </div>
+          <div class="detail"><div class="detail-in">
+            <h4>The gap</h4><p>Most financial bots state a number and stop. The useful question is why a margin is high or a ratio is low, which is what a human analyst actually gets asked.</p>
+            <h4>What I built</h4><p>A chatbot that pulls Apple, Microsoft and Tesla 10-K data straight from SEC EDGAR (FY2023 to FY2025), engineers 12 derived metrics, and serves context-aware explanations through a Flask app with per-user session state.</p>
+            <h4>What I found</h4><p>Testing surfaced a real normalization bug where hyphenated queries silently returned wrong answers, caught and fixed before it shipped. Built during the BCG X GenAI Job Simulation (Forage).</p>
+          </div></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <canvas class="cover" data-viz="scatter" width="760" height="264"></canvas>
+        <div class="card-body">
+          <div class="domain">Regression · Housing</div>
+          <div class="q">Which features of a Maine home actually move its sale price?</div>
+          <div class="metric"><span class="big">34.2%</span><span class="unit">of price variance explained, up from 10.6%</span></div>
+          <div class="tags"><span class="tag">R</span><span class="tag">Regression</span><span class="tag">ANOVA</span><span class="tag">Feature Engineering</span></div>
+          <div class="card-foot">
+            <button class="expand-btn" aria-expanded="false">Read the full story <span class="chev">▾</span></button>
+            <div class="links"><a href="https://github.com/Amy-way05/redfin-maine-price-analysis" target="_blank" rel="noopener">GitHub</a></div>
+          </div>
+          <div class="detail"><div class="detail-in">
+            <h4>The gap</h4><p>A single-predictor model explained only 10.6% of the variation in Maine home prices, not nearly enough to say which features actually matter.</p>
+            <h4>What I built</h4><p>A multi-predictor regression on 7,701 Redfin listings, from ANOVA through multiple linear regression, with feature engineering and property-type encoding.</p>
+            <h4>What I found</h4><p>Thoughtful features and encoding more than tripled explanatory power, lifting adjusted R² from 10.6% to 34.2% and isolating which property characteristics significantly predict sale price.</p>
+          </div></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <canvas class="cover" data-viz="cluster" width="760" height="264"></canvas>
+        <div class="card-body">
+          <div class="domain">Client work · Segmentation</div>
+          <div class="q">Out of 3,000 customers, which ones are actually worth chasing?</div>
+          <div class="metric"><span class="big">3,000+</span><span class="unit">survey responses turned into a client growth strategy</span></div>
+          <div class="tags"><span class="tag">R</span><span class="tag">Python</span><span class="tag">PCA</span><span class="tag">K-Means</span><span class="tag">Tableau</span></div>
+          <div class="card-foot">
+            <button class="expand-btn" aria-expanded="false">Read the full story <span class="chev">▾</span></button>
+            <div class="links"><a href="https://github.com/Amy-way05/consumer-segmentation-analysis" target="_blank" rel="noopener">GitHub</a></div>
+          </div>
+          <div class="detail"><div class="detail-in">
+            <h4>The gap</h4><p>A Maine client (Wyman and Son) had 3,000+ survey responses and no clear view of which customer segment to build their marketing around.</p>
+            <h4>What I built</h4><p>PCA for dimensionality reduction and K-means clustering with statistical validation (p &lt; 0.001), delivered as a client-facing analysis.</p>
+            <h4>What I found</h4><p>High-intent teen and tween households were the primary growth segment, a finding that directly informed the client's marketing strategy.</p>
+          </div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="block" id="writing" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="reveal" style="margin-bottom:2.6rem"><h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem)">Writing</h2><p style="color:var(--ink-2);margin:.6rem 0 0;font-size:1rem">Longer-form pieces on the projects and ideas I learned the most from.</p></div>
+    <div class="writing writing-3">
+      <a class="article reveal" href="https://medium.com/@amrutha18/sql-was-designed-for-people-who-had-never-programmed-so-why-does-it-still-feel-hard-337362f14c36" target="_blank" rel="noopener">
+        <div class="src">Medium</div>
+        <h3>SQL was designed for people who'd never programmed. So why does it still feel hard?</h3>
+        <p>A language built to read like plain English, yet it trips up people who code for a living. A look at why SQL feels the way it does, and how to think in it instead of fighting it.</p>
+        <div class="go">Read on Medium →</div>
+      </a>
+      <a class="article reveal" href="https://medium.com/@amrutha.sultan/scoring-72-531-census-tracts-for-food-vulnerability-81dfb5d5dbbd" target="_blank" rel="noopener">
+        <div class="src">Medium</div>
+        <h3>Scoring 72,531 census tracts for food vulnerability</h3>
+        <p>If you could open only 10 new food pantries in America tomorrow, which 10 counties would save the most lives, and why? The data already exists. A single reproducible ranking didn't.</p>
+        <div class="go">Read on Medium →</div>
+      </a>
+      <a class="article reveal" href="https://amruthar18.hashnode.dev/building-a-decision-support-framework-when-no-dataset-exists" target="_blank" rel="noopener">
+        <div class="src">Hashnode</div>
+        <h3>Building a decision-support framework when no dataset exists</h3>
+        <p>The hardest projects are the ones with no prior work to reference. No benchmark, no dataset, no paper to cite. Penalty-kill deployment in NCAA hockey was exactly that.</p>
+        <div class="go">Read on Hashnode →</div>
       </a>
     </div>
   </div>
 </section>
 
-<section id="preprint">
-  <div class="container">
-    <h2 class="section-title reveal">Research</h2>
-    <div class="preprint-card reveal">
-      <span class="preprint-badge">First Author &middot; Preprint &middot; SportRxiv &middot; 2026</span>
-      <h3 class="preprint-title">Penalty-kill personnel deployment and offensive-value exposure in NCAA ice hockey: a box-score decision-support framework</h3>
-      <p class="preprint-authors"><strong>Ravikumar, A.</strong>, Kaya, T., Artan, N.S., Taber, C., Morris, J.R., Raval, M.S.</p>
-      <p class="preprint-abstract">Analyzed penalty-kill decision-making across 55 NCAA Division I programs using reinforcement learning and probabilistic modeling. Built the dataset from scratch (no public source existed), validated via leave-one-season-out cross-validation and 500-game bootstrap resampling. The framework gives coaching staff data-grounded personnel recommendations for situations that were previously guided entirely by instinct and film review.</p>
-      <div class="project-links" style="margin-top:14px"><a href="https://doi.org/10.51224/SportRxiv.972" target="_blank" class="project-link">Read on SportRxiv</a></div>
+<section class="block" id="research">
+  <div class="wrap">
+    <div class="shead reveal"><h2>Research</h2></div>
+    <div class="paper-card reveal">
+      <div class="src">First author · Preprint</div>
+      <h3>Penalty-kill personnel deployment and offensive-value exposure in NCAA ice hockey: a box-score decision-support framework</h3>
+      <div class="authors"><b>Ravikumar, A.</b>, Kaya, T., Artan, N.S., Taber, C., Morris, J.R., Raval, M.S.</div>
+      <p>Analyzed penalty-kill decision-making across 55 NCAA Division I programmes using reinforcement learning and probabilistic modeling. Built the dataset from scratch, validated via leave-one-season-out cross-validation and 500-game bootstrap resampling. The framework gives coaching staff data-grounded personnel recommendations for situations previously guided entirely by instinct and film review.</p>
+      <a class="btn" href="https://doi.org/10.51224/SportRxiv.972" target="_blank" rel="noopener">Read on SportRxiv</a>
     </div>
   </div>
 </section>
 
-<section id="certifications">
-  <div class="container">
-    <h2 class="section-title reveal">Certifications</h2>
-    <div class="certs-grid">
-      <div class="cert reveal">
-        <div class="cert-issuer">BCG X &middot; Forage</div>
-        <h3 class="cert-name">GenAI Job Simulation</h3>
-        <div class="cert-date">August 2026 &middot; Junior Data Scientist, GenAI Consulting Team</div>
-        <p class="cert-desc">Completed a simulation involving AI-powered financial chatbot development for BCG's GenAI Consulting team. Integrated and interpreted complex financial data from 10-K and 10-Q reports, employed rule-based logic and Python (pandas) to create a chatbot providing user-friendly financial insights and analysis. Deployed as a live Flask web app.</p>
+<section class="block" id="resume">
+  <div class="wrap">
+    <div class="cv reveal">
+      <div>
+        <h2>Two tracks, one click</h2>
+        <p>I work across research and applied ML. Grab whichever résumé fits what you're hiring for.</p>
       </div>
-      <div class="cert reveal reveal-d1">
-        <div class="cert-issuer">Quantium &middot; Forage</div>
-        <h3 class="cert-name">Data Analytics Job Simulation</h3>
-        <div class="cert-date">May 2026 &middot; Data Science Team</div>
-        <p class="cert-desc">Completed a simulation focused on data analytics and commercial insights. Developed expertise in data preparation and customer analytics, utilizing transaction datasets to extract insights and deliver data-driven commercial recommendations. Identified benchmark stores for uplift testing on trial store layouts, enabling evidence-based decision-making. Created comprehensive reports for the Category Manager to support strategic decisions.</p>
+      <div class="cv-dl">
+        <a class="dl" href="AR_research_resume.pdf" download>
+          <span><span class="t">Research résumé</span><span class="s">Study design, causal inference, publication</span></span><span class="ic">↓</span>
+        </a>
+        <a class="dl" href="AR_AppliedML_Resume.pdf" download>
+          <span><span class="t">Applied ML résumé</span><span class="s">Modeling, pipelines, deployed tools</span></span><span class="ic">↓</span>
+        </a>
       </div>
-      <a href="https://northeastern.badges.parchment.com/public/credentials/1MbKlxFCTPqFz_4cNfgHFA" target="_blank" style="text-decoration:none;color:inherit" class="cert reveal reveal-d2">
-        <div class="cert-issuer">Northeastern &middot; Roux Institute</div>
-        <h3 class="cert-name">Innovation Challenge Digital Badge</h3>
-        <div class="cert-date">March 2026</div>
-        <p class="cert-desc">Worked 1:1 with a nonprofit partner to scope a pressing challenge, develop a solution, and present it at the Roux Entrepreneurship showcase. <span style="color:var(--accent);font-size:11px;font-family:var(--mono)">View badge &rarr;</span></p>
-      </a>
     </div>
   </div>
 </section>
 
-<section id="contact" class="contact-section">
-  <div class="container">
-    <h2 class="section-title reveal">Contact</h2>
-    <p class="contact-text reveal">I'm looking for full-time roles where data drives real decisions. If you're building something where the model needs to work and the person using it needs to understand why, I'd like to hear about it.</p>
-    <a href="mailto:ravikumar.amr@northeastern.edu" class="contact-email reveal">ravikumar.amr@northeastern.edu</a>
-    <div class="contact-socials reveal">
-      <a href="https://github.com/Amy-way05" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/amrutha218" target="_blank">LinkedIn</a>
-      <a href="https://scholar.google.com/citations?user=RIVcDU8AAAAJ" target="_blank">Google Scholar</a>
-      <a href="https://medium.com/@amrutha.sultan" target="_blank">Medium</a>
-      <a href="https://amruthar18.hashnode.dev" target="_blank">Hashnode</a>
+<section class="contact" id="contact">
+  <div class="wrap reveal">
+    <h2>If the model has to work and the person using it has to understand why, let's talk.</h2>
+    <p>I'm looking for full-time roles starting January 2027 where data drives real decisions.</p>
+    <a class="email" href="mailto:amyway0502@gmail.com">amyway0502@gmail.com</a>
+    <div class="social">
+      <a href="https://github.com/Amy-way05" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/amrutha218" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=RIVcDU8AAAAJ" target="_blank" rel="noopener">Scholar</a>
+      <a href="https://medium.com/@amrutha.sultan" target="_blank" rel="noopener">Medium</a>
     </div>
   </div>
 </section>
 
-<footer><div class="container">Amrutha Ravikumar &middot; 2026</div></footer>
+<footer><div class="wrap">Amrutha Ravikumar</div></footer>
 
 <script>
-const observer=new IntersectionObserver(e=>{e.forEach(el=>{if(el.isIntersecting){el.target.classList.add('visible');observer.unobserve(el.target)}})},{threshold:0.1,rootMargin:'0px 0px -30px 0px'});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const REDUCE=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+const C={ink:'#9A978C',line:'#D9D4C7',accent:'#0E5A4F',warm:'#B26B20',paper:'#FBF9F3'};
 
-document.getElementById('nav').addEventListener('scroll',null);
-window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>40)},{passive:true});
+const tog=document.querySelector('.nav-toggle'),links=document.getElementById('navlinks');
+tog.addEventListener('click',()=>{const o=links.classList.toggle('open');tog.setAttribute('aria-expanded',o)});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');tog.setAttribute('aria-expanded',false)}));
 
-const co=new IntersectionObserver(e=>{e.forEach(el=>{if(!el.isIntersecting)return;const t=el.target;if(t.dataset.special){t.textContent=t.dataset.special;co.unobserve(t);return}const target=parseFloat(t.dataset.target),dec=parseInt(t.dataset.decimals||'0');if(!target){co.unobserve(t);return}const dur=1400,start=performance.now();function tick(now){const p=Math.min((now-start)/dur,1),eased=1-Math.pow(1-p,3),cur=eased*target;t.textContent=dec>0?cur.toFixed(dec):Math.floor(cur).toLocaleString();if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);co.unobserve(t)})},{threshold:0.5});
-document.querySelectorAll('.stat-value').forEach(el=>co.observe(el));
+document.querySelectorAll('.expand-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const card=btn.closest('.card'),detail=card.querySelector('.detail'),open=btn.getAttribute('aria-expanded')==='true';
+    btn.setAttribute('aria-expanded',!open);
+    btn.childNodes[0].nodeValue=open?'Read the full story ':'Close ';
+    detail.style.maxHeight=open?'0':detail.querySelector('.detail-in').scrollHeight+30+'px';
+  });
+});
 
-if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.reveal').forEach(el=>{el.classList.add('visible');el.style.transition='none'})}
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+function animStats(){
+  document.querySelectorAll('#statrow .n').forEach(el=>{
+    const to=parseFloat(el.dataset.to),fmt=el.dataset.fmt,suf=el.dataset.suffix||'';
+    if(REDUCE){el.textContent=(fmt==='int'?Math.round(to).toLocaleString():to)+suf;return;}
+    const dur=1400,t0=performance.now();
+    function step(t){let p=Math.min(1,(t-t0)/dur);p=1-Math.pow(1-p,3);
+      let v=to*p;el.textContent=(fmt==='int'?Math.round(v).toLocaleString():v.toFixed(2))+suf;
+      if(p<1)requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  });
+}
+const sio=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){animStats();sio.disconnect()}})},{threshold:.4});
+sio.observe(document.getElementById('statrow'));
+
+(function(){
+  const el=document.getElementById('typed');if(!el)return;
+  const phrases=["I got into data through business.","So there's always a face in mind for who reads the output.","When the dataset doesn't exist, I build it too."];
+  if(REDUCE){el.textContent=phrases[0];return;}
+  let pi=0,ci=0,del=false;
+  function tick(){
+    const p=phrases[pi];el.textContent=p.slice(0,ci);
+    if(!del){ci++;if(ci>p.length){del=true;setTimeout(tick,1600);return;}}
+    else{ci--;if(ci<0){del=false;pi=(pi+1)%phrases.length;ci=0;}}
+    setTimeout(tick,del?30:destep(p,ci));
+  }
+  function destep(p,ci){const ch=p[ci-1]||'';return (ch===' '?70:52)+Math.random()*30;}
+  tick();
+})();
+
+function coverCtx(cv){const ctx=cv.getContext('2d');const DPR=Math.min(2,window.devicePixelRatio||1);
+  const r=cv.getBoundingClientRect();const W=r.width||380,H=132;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);return{ctx,W,H};}
+
+function drawCover(cv){
+  const viz=cv.dataset.viz;const {ctx,W,H}=coverCtx(cv);
+  let t=0;const run=()=>{
+    ctx.fillStyle='#FBF9F3';ctx.fillRect(0,0,W,H);
+    if(viz==='heat'){
+      // rink heat zones (shot danger toward the goal on the right)
+      const cols=12,rows=4,cw=W/cols,ch=H/rows;
+      for(let i=0;i<cols;i++)for(let j=0;j<rows;j++){
+        const d=Math.hypot(i-9.5,j-1.5);const v=Math.max(0,1-d/8)*(0.5+0.5*Math.sin(t*0.03+i*0.5+j));
+        ctx.fillStyle=`rgba(178,107,32,${0.06+v*0.62})`;ctx.fillRect(i*cw+1,j*ch+1,cw-2,ch-2);}
+      // rink markings: centre line, faceoff circle, goal crease + net on the right
+      ctx.strokeStyle='rgba(14,90,79,.45)';ctx.lineWidth=2;
+      ctx.beginPath();ctx.moveTo(W*0.14,8);ctx.lineTo(W*0.14,H-8);ctx.stroke();           // blue line
+      ctx.beginPath();ctx.arc(W*0.32,H/2,15,0,7);ctx.stroke();                              // faceoff circle
+      ctx.beginPath();ctx.arc(W*0.9,H/2,26,-Math.PI/2,Math.PI/2);ctx.stroke();              // goal crease arc
+      ctx.strokeStyle='rgba(14,90,79,.8)';ctx.lineWidth=2.5;
+      ctx.strokeRect(W*0.9,H/2-13,10,26);                                                   // goal/net
+    } else if(viz==='did'){
+      const p=Math.min(1,t/70);const mid=W*0.42;const base=(x)=>H*0.62-x*0.12;
+      ctx.fillStyle='rgba(178,107,32,.14)';ctx.beginPath();ctx.moveTo(mid,base(mid));
+      for(let x=mid;x<=W*0.9;x++){ctx.lineTo(x,base(x)-(x-mid)*0.38*p);}
+      for(let x=W*0.9;x>=mid;x--){ctx.lineTo(x,base(x));}ctx.fill();
+      ctx.strokeStyle='#8B8B84';ctx.lineWidth=3;ctx.beginPath();for(let x=W*0.1;x<=W*0.9;x++){const y=base(x);x===Math.floor(W*0.1)?ctx.moveTo(x,y):ctx.lineTo(x,y);}ctx.stroke();
+      ctx.strokeStyle=C.accent;ctx.lineWidth=3.5;ctx.beginPath();
+      for(let x=W*0.1;x<=W*0.9;x++){let y=base(x);if(x>mid)y-=(x-mid)*0.38*p;x===Math.floor(W*0.1)?ctx.moveTo(x,y):ctx.lineTo(x,y);}ctx.stroke();
+      ctx.strokeStyle='rgba(23,24,27,.25)';ctx.setLineDash([4,4]);ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(mid,20);ctx.lineTo(mid,H-14);ctx.stroke();ctx.setLineDash([]);
+    } else if(viz==='curve'){
+      const L=(x)=>1/(1+Math.exp(-(x-0.5)*10));const p=Math.min(1,t/80);
+      ctx.fillStyle='rgba(14,90,79,.12)';ctx.beginPath();
+      for(let i=0;i<=60;i++){const x=i/60;const y=H-14-L(x)*(H-30);ctx.lineTo(14+x*(W-28),y-8);}
+      for(let i=60;i>=0;i--){const x=i/60;const y=H-14-L(x)*(H-30);ctx.lineTo(14+x*(W-28),y+8);}ctx.fill();
+      ctx.strokeStyle=C.accent;ctx.lineWidth=3.5;ctx.beginPath();
+      for(let i=0;i<=60*p;i++){const x=i/60;const y=H-14-L(x)*(H-30);i===0?ctx.moveTo(14+x*(W-28),y):ctx.lineTo(14+x*(W-28),y);}ctx.stroke();
+      for(let k=0;k<16;k++){const x=((k*0.137)%1);const jitter=(Math.sin(k*9)*0.5);const y=H-14-(L(x)+jitter*0.12)*(H-30);
+        ctx.beginPath();ctx.arc(14+x*(W-28),Math.max(12,Math.min(H-12,y)),3,0,7);ctx.fillStyle=C.warm;ctx.globalAlpha=.7;ctx.fill();ctx.globalAlpha=1;}
+    } else if(viz==='grid'){
+      const cols=16,rows=5,cw=W/cols,ch=H/rows;
+      for(let i=0;i<cols;i++)for(let j=0;j<rows;j++){
+        let n=Math.sin(i*12.9+j*78.2)*43758.5;n=n-Math.floor(n);
+        const pulse=0.5+0.5*Math.sin(t*0.025+i*0.4);const val=n*pulse;
+        ctx.fillStyle = val>0.6?`rgba(178,107,32,${0.25+val*0.6})`:`rgba(14,90,79,${0.1+val*0.4})`;
+        ctx.fillRect(i*cw+1.5,j*ch+1.5,cw-3,ch-3);}
+    } else if(viz==='bars'){
+      // candlesticks (financial 10-K analysis)
+      const n=11,bw=(W-28)/n,p=Math.min(1,t/70);
+      const cd=[[.55,.78,.5,.82],[.6,.72,.45,.66],[.5,.9,.48,.86],[.62,.7,.52,.58],[.55,.95,.5,.9],
+        [.6,.68,.4,.5],[.48,.74,.44,.7],[.66,.86,.6,.8],[.55,.6,.38,.46],[.5,.82,.46,.78],[.62,.92,.56,.88]];
+      for(let i=0;i<n;i++){const d=cd[i];const up=d[3]>=d[0];const col=up?C.accent:C.warm;
+        const cx=14+i*bw+bw/2;const Y=(v)=>H-12-v*(H-24)*p;
+        ctx.strokeStyle=col;ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(cx,Y(d[1]));ctx.lineTo(cx,Y(d[2]));ctx.stroke();
+        ctx.fillStyle=col;ctx.globalAlpha=up?0.85:0.9;
+        const yo=Y(Math.max(d[0],d[3])),yc=Y(Math.min(d[0],d[3]));ctx.fillRect(cx-bw*0.28,yo,bw*0.56,Math.max(2,yc-yo));ctx.globalAlpha=1;}
+    } else if(viz==='classify'){
+      // two classes (open vs closed) with a decision boundary
+      const p=Math.min(1,t/80);
+      // boundary
+      ctx.strokeStyle='rgba(23,24,27,.22)';ctx.setLineDash([5,5]);ctx.lineWidth=2;
+      ctx.beginPath();ctx.moveTo(W*0.2,H*0.05);ctx.lineTo(W*0.8,H*0.95);ctx.stroke();ctx.setLineDash([]);
+      for(let k=0;k<30;k++){
+        let n=Math.sin(k*17.3)*9999;n=n-Math.floor(n);
+        let m=Math.sin(k*4.1)*9999;m=m-Math.floor(m);
+        const left=k%2===0;
+        const bx=left?0.15+n*0.3:0.55+n*0.32;const by=left?0.12+m*0.7:0.2+m*0.72;
+        const x=14+bx*(W-28),y=12+by*(H-24);const sx=W/2,sy=H/2;
+        ctx.beginPath();ctx.arc(sx+(x-sx)*p,sy+(y-sy)*p,4,0,7);
+        ctx.fillStyle=left?C.accent:C.warm;ctx.globalAlpha=.8;ctx.fill();ctx.globalAlpha=1;}
+    } else if(viz==='scatter'){
+      // regression with prediction band (price vs feature, R2 improving)
+      const p=Math.min(1,t/80);const m=0.62,b=0.14;
+      ctx.fillStyle='rgba(14,90,79,.12)';ctx.beginPath();
+      ctx.moveTo(14,H-12-(b)*(H-24)+14);ctx.lineTo(W-14,H-12-(b+m)*(H-24)+14);
+      ctx.lineTo(W-14,H-12-(b+m)*(H-24)-14);ctx.lineTo(14,H-12-(b)*(H-24)-14);ctx.fill();
+      for(let k=0;k<26;k++){let n=Math.sin(k*23.1)*9999;n=n-Math.floor(n);
+        let r=Math.sin(k*7.7)*9999;r=r-Math.floor(r);
+        const x=n;const y=b+m*x+(r-0.5)*0.26;
+        ctx.beginPath();ctx.arc(14+x*(W-28),H-12-Math.max(0,Math.min(1,y))*(H-24),3.2,0,7);
+        ctx.fillStyle=C.warm;ctx.globalAlpha=.75;ctx.fill();ctx.globalAlpha=1;}
+      ctx.strokeStyle=C.accent;ctx.lineWidth=3.5;ctx.lineCap='round';ctx.beginPath();
+      ctx.moveTo(14,H-12-b*(H-24));ctx.lineTo(14+p*(W-28),H-12-(b+m*p)*(H-24));ctx.stroke();
+    } else if(viz==='cluster'){
+      const centers=[[W*0.28,H*0.4],[W*0.6,H*0.62],[W*0.78,H*0.32]];
+      const cols=[C.accent,C.warm,'#2E6E63'];const p=Math.min(1,t/90);
+      for(let k=0;k<3;k++)for(let m=0;m<10;m++){
+        const seed=k*33+m*7;const ang=seed*2.4,rad=18+((seed*13)%22);
+        const sx=W*0.5+Math.cos(seed)*W*0.3,sy=H*0.5+Math.sin(seed*1.3)*H*0.3;
+        const tx=centers[k][0]+Math.cos(ang)*rad,ty=centers[k][1]+Math.sin(ang)*rad;
+        const x=sx+(tx-sx)*p,y=sy+(ty-sy)*p;
+        ctx.beginPath();ctx.arc(x,y,4,0,7);ctx.fillStyle=cols[k];ctx.globalAlpha=.8;ctx.fill();ctx.globalAlpha=1;}
+      centers.forEach((c,k)=>{ctx.beginPath();ctx.arc(c[0],c[1],7*p,0,7);ctx.strokeStyle=cols[k];ctx.lineWidth=2.5;ctx.stroke();});
+    }
+    t++;
+    if(REDUCE){if(t<120)requestAnimationFrame(run);return;}
+    if(t<600||viz==='heat'||viz==='grid')requestAnimationFrame(run);
+  };
+  run();
+}
+const cov=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting&&!e.target._on){e.target._on=1;drawCover(e.target);cov.unobserve(e.target);}})},{threshold:.2});
+document.querySelectorAll('.cover').forEach(c=>cov.observe(c));
 </script>
 </body>
 </html>
